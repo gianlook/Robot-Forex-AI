@@ -1,0 +1,6 @@
+{
+  "name": "AlphaBot - Binary Trading OS",
+  "description": "Sistema profesional de trading algorítmico para opciones binarias con IA, gestión de riesgo avanzada y dashboard multiactivo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Analysis", "Real-time Charts", "Multi-broker Integration"]
+}
